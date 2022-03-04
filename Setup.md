@@ -1,11 +1,3 @@
-# Installation
- 
-```shell
-haxelib install slick_addons
-```
-
-Be sure to update often as new features are added!
-
 # Project.xml
 
 Example Path Settings in the `Project.xml` that are compatible with the pathing system
